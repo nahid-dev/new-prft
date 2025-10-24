@@ -14,7 +14,7 @@ const ResumeViewModal = ({ setIsOpenResumeModal }) => {
       {/* PDF VIEWER - Full height */}
       <div className="flex-grow">
         <iframe
-          src="/resume_of_khalek.pdf"
+          src="/Md_Abdul_Khalek.pdf"
           className="w-full h-full"
           title="PDF Preview"
         ></iframe>
