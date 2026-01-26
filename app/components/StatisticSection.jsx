@@ -4,40 +4,9 @@ import Container from "@/components/shared/Container";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
 import React from "react";
+import { statistics } from "@/lib/options";
 
-const statistics = [
-  {
-    id: 1,
-    title: "Production Experience",
-    helper_Text: "Years",
-    length: 1.5,
-    theme: {
-      background: "highlight",
-      icon: "/custom-svg/circle.svg",
-    },
-  },
-  {
-    id: 2,
-    title: "Real-world Applications",
-    helper_Text: "projects",
-    length: 10,
-    theme: {
-      background: "dark-gray",
-      icon: "/custom-svg/triangle.svg",
-      border: true,
-    },
-  },
-  {
-    id: 3,
-    title: "In modern web stack",
-    helper_Text: "Technologies",
-    length: 15,
-    theme: {
-      background: "lighter",
-      icon: "/custom-svg/star.svg",
-    },
-  },
-];
+
 
 const themes = {
   highlight: "bg-highlight",
