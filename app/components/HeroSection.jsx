@@ -3,7 +3,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import ProfileCard from "@/components/shared/common/ProfileCard";
 import SubTag from "@/components/shared/common/SubTag";
 import Container from "@/components/shared/Container";
-import React, { useRef, useState } from "react";
+import React, { useEffect, useRef } from "react";
 import MainHeading from "./MainHeading";
 import HighlightButton from "@/components/shared/common/HighlightButton";
 import { BackgroundBeams } from "@/components/ui/background-beams";
@@ -22,6 +22,20 @@ const HeroSection = () => {
     offset: ["start start", "end start"],
   });
   const slowScroll = useTransform(scrollYProgress, [0, 1], ["0px", "-200px"]);
+
+  useEffect(() => {
+    const trackVisit = async () => {
+      try {
+        const response = await fetch('/api/visitor', { method: 'POST' });
+        const data = await response.json();
+      } catch (error) {
+        console.error("Failed to track visit", error);
+      }
+    };
+    trackVisit();
+  }, [])
+
+  
 
   return (
     <div ref={ref} className="py-20 relative">
