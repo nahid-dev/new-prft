@@ -57,7 +57,7 @@ const VisitorPage = () => {
             
             <p className="text-xl text-gray-400 mb-16 max-w-2xl mx-auto leading-relaxed">
               Tracking every interaction and engagement across our platform. 
-              We're proud to see how many people are joining our journey.
+              We`&apos;`re proud to see how many people are joining our journey.
             </p>
           </motion.div>
 
