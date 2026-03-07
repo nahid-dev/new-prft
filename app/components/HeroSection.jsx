@@ -3,7 +3,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import ProfileCard from "@/components/shared/common/ProfileCard";
 import SubTag from "@/components/shared/common/SubTag";
 import Container from "@/components/shared/Container";
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import MainHeading from "./MainHeading";
 import HighlightButton from "@/components/shared/common/HighlightButton";
 import { BackgroundBeams } from "@/components/ui/background-beams";
