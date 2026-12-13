@@ -7,7 +7,7 @@ const data = [
   {
   id: 5,
   name: "Shykat Raha",
-  image: "https://media.licdn.com/dms/image/v2/D5603AQHINeIYX8cg9g/profile-displayphoto-crop_800_800/B56Zoz3ylEJQAI-/0/1761806856317?e=1798675200&v=beta&t=z-_uZN7iolz3kWJSd6eScSx0bckVCiT_X8bK8G_QGGI",
+  image: "/images/shaykat-raha.jpg",
   role: "Software Engineer",
   link: "https://www.linkedin.com/in/shykat-raha1/",
   quote:
@@ -15,10 +15,10 @@ const data = [
 },
 {
   id: 7,
-  name: "Mehedi Hasan",
-  image: "/images/mehedi.jpg",
+  name: "Mehedi Hasan Nasim",
+  image: "/images/Nasim.jpg",
   role: "Software Engineer",
-  link: "https://www.linkedin.com/",
+  link: "https://www.linkedin.com/in/mehedi-hasan-nasim/",
   quote:
     "Working with Md. Abdul Khalek has been a positive experience. He approaches development challenges with patience and a problem-solving mindset. His knowledge of JavaScript, React, and modern web development practices allows him to build efficient and user-friendly applications. He is also a great team player who communicates effectively and takes responsibility for his work. I would highly recommend him.",
 },
