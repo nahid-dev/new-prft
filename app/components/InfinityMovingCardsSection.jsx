@@ -7,7 +7,7 @@ const data = [
   {
   id: 5,
   name: "Shykat Raha",
-  image: "/images/shaykat-raha.jpg",
+  image: "/images/shaykat-raha.png",
   role: "Software Engineer",
   link: "https://www.linkedin.com/in/shykat-raha1/",
   quote:
